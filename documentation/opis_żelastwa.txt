@@ -1,0 +1,16 @@
+PIN     GPIO    Opis
+31      26      ADC0                      n.c.  
+32      27      ADC1                      n.c.
+24      18      push button (nie używany) n.c.
+20      15      debug pin 1               n.c.
+19      14      debug pin 2               n.c.
+11      8       SDA                       ok
+12      9       SCL                       ok
+        25      LED                       ok
+15      11      power contactor           GP15  ok
+16      12      logic feedback            GP6   ok
+9       6       PWM                       n.c.
+1       0       TX                        ok
+2       1       RX                        ok
+14      10      not WR                    GP7   ok
+

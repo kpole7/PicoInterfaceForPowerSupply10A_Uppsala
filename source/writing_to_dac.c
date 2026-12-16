@@ -17,7 +17,7 @@
 
 #define PSU_ADDRESS_BITS				3
 
-#define GPIO_FOR_NOT_WR_OUTPUT			10
+#define GPIO_FOR_NOT_WR_OUTPUT			7
 
 #define I2C_CONSECUTIVE_ERRORS_LIMIT	100
 
@@ -255,7 +255,7 @@ void writeToDacStateMachine(void){
 			gpio_put( GPIO_FOR_NOT_WR_OUTPUT, false );
 			WrittenToDacValue[WritingToDac_Channel] = InstantaneousSetpointDacValue[WritingToDac_Channel];
 
-#if 1
+#if 0
 			changeDebugPin1(true);
 			uint32_t DacAddress = decodeDataSentToPcf8574s( &DebugValueWrittenToDac[0], DebugValueWrittenToPCFs ); // just for debugging
 			printf( "%s\ti2c\t%d\t%d\t%d\t%d\t%d\n",

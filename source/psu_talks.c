@@ -13,9 +13,9 @@
 //---------------------------------------------------------------------------------------------------
 
 // Output port for switching the power contactor on/off
-#define GPIO_FOR_POWER_CONTACTOR		11
+#define GPIO_FOR_POWER_CONTACTOR		15
 
-#define GPIO_FOR_PSU_LOGIC_FEEDBACK		12
+#define GPIO_FOR_PSU_LOGIC_FEEDBACK		6
 
 /// This constant is used to define the ramp according to which the current changes occur.
 /// The output current changes more slowly in this region:
