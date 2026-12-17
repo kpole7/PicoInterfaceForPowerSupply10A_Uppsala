@@ -38,9 +38,9 @@ void initializeI2cOutputs(void){
 /// @return true on success
 /// @return false on failure
 bool i2cWrite( uint8_t I2cAddress, uint8_t Value) {
-
+#if 0
 	changeDebugPin2(true);
-
+#endif
 #if SIMULATE_HARDWARE_PSU == 1
 	// debugging
 
@@ -65,9 +65,9 @@ bool i2cWrite( uint8_t I2cAddress, uint8_t Value) {
 	int Result = i2c_write_timeout_us( I2C_PORT, I2cAddress, &Value, 1, false, 600 );
 
 #endif
-
+#if 0
 	changeDebugPin2(false); // measured time = 420 us;  2025-10-30
-
+#endif
 #if 1 // debugging
 	if (PCF8574_ADDRESS_1 == I2cAddress){
 		DebugValueWrittenToPCFs &= 0x00FFu;
