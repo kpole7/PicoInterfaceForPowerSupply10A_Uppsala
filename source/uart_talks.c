@@ -186,9 +186,11 @@ static void serialPortInterruptHandler( void ){
 		if( !Result){
 			UartErrorTemporary |= UART_ERROR_INPUT_BUFFER_OVERFLOW;
 		}
+#if UART_ENABLE_ECHO
 		if (uart_is_writable( UART_ID )){
 			uart_putc_raw( UART_ID, IncomingCharacter ); // send echo
 		}
+#endif
 		atomic_store_explicit( &WhenReceivedLastByte, time_us_64(), memory_order_relaxed ); // to check how long the silence lasts in the incoming transmission
 
 		// Check if there is any outgoing transmission

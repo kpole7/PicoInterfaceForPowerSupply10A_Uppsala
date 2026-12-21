@@ -22,6 +22,9 @@
 /// i2c error messages will be sent without prompting.
 #define SEND_I2C_ERROR_MESSAGE_ASYNCHRONOUSLY	1
 
+/// Enable UART echo (1 to enable, 0 to disable)
+#define UART_ENABLE_ECHO				0
+
 /// The 1'st PCF8574 address (A0=A1=A2=high)
 #define PCF8574_ADDRESS_2				0x27
 
