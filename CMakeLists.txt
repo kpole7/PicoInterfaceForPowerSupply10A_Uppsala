@@ -62,9 +62,15 @@ target_link_libraries(power_source_10A_Uppsala
 	hardware_i2c
 )
 
-# enable usb output, disable uart output
+# usb & uart outputs settings
 pico_enable_stdio_usb(power_source_10A_Uppsala 0)
 pico_enable_stdio_uart(power_source_10A_Uppsala 1)
+
+target_compile_definitions(power_source_10A_Uppsala PRIVATE
+    PICO_DEFAULT_UART=1
+    PICO_DEFAULT_UART_TX_PIN=4
+    PICO_DEFAULT_UART_RX_PIN=5
+)
 
 # create map/bin/hex/uf2 file etc.
 pico_add_extra_outputs(power_source_10A_Uppsala)
